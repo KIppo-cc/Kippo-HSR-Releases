@@ -9,7 +9,7 @@ A free, standalone cheat injector for Honkai: Star Rail. No account, no license 
 3. Close Star Rail if it's running.
 4. Run `KippoInjector.exe` (as Administrator, if prompted). It auto-detects a standard
    HoYoPlay install and launches the game with the payload injected.
-5. If auto-detect doesn't find your install, a file picker will open — point it at
+5. If auto-detect doesn't find your install, a file picker will open. Point it at
    `StarRail.exe`.
 
 ## What it does
